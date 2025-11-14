@@ -1,0 +1,93 @@
+
+body {
+    font-family: "jumble", sans-serif;
+font-weight: 700;
+font-style: normal;
+    background: #f8e7d2; 
+    color: #2E2E2E; 
+}
+
+h2, h1, h4 {
+    font-family: "jumble", sans-serif;
+font-weight: 500;
+font-style: normal;
+    font-weight: 500;
+    color: #f26522;
+}
+
+.sidebar {
+    width: 220px;
+    min-height: 100vh;
+    background: #f8e7d2; 
+    border-right: 4px solid #FF7A3D;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.logo-box {
+    border-bottom: 1px solid #FF7A3D;
+}
+
+.sidebar .nav-link {
+    color: #5A3A2E;
+    padding: 20px 5px;
+    font-size: 1rem;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+    color: #FF7A3D;
+    font-weight: bold;
+}
+
+
+.social-icon {
+    font-size: 2rem;
+    margin: 0 10px;
+    color:  ;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    color: #FF7A3D;
+}
+
+
+main {
+    margin-left: 200px;
+    width: calc(100% - 220px);
+}
+
+.top-header 
+{
+	background: #ffc48c;
+	
+}
+
+
+.promo-section img {
+    height: 500px;
+    object-fit: scale-down;
+}
+
+
+	.info-section p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #5A3A2E;
+}
+
+}
+
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        position: relative;
+    }
+    main {
+        margin-left: 0;
+        width: 100%;
+    }
+}
